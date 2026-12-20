@@ -1,0 +1,15 @@
+bin_id,location,type,x_km,y_km,capacity_l,initial_fill,fill_rate
+B01,Central Market,market,2.2,1.2,1100,40,30
+B02,Lake Road Homes,home,4.0,1.2,240,30,9
+B03,Town School,school,5.8,1.2,660,35,14
+B04,Hill Street Homes,home,7.6,1.2,240,20,9
+B05,Station Road Homes,home,2.2,3.5,240,45,9
+B06,General Hospital,hospital,4.0,3.5,1100,50,18
+B07,Bus Stand Market,market,7.6,3.5,1100,30,30
+B08,Temple Road Homes,home,9.4,3.5,240,25,9
+B09,Primary School,school,2.2,8.2,660,40,14
+B10,Galle Road Homes,home,4.0,5.8,240,35,9
+B11,Fish Market,market,5.8,5.8,1100,45,30
+B12,Beach Road Homes,home,9.4,5.8,240,30,9
+B13,Maternity Hospital,hospital,5.8,8.2,1100,40,18
+B14,Park Road Homes,home,7.6,8.2,240,50,9
